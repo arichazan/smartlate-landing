@@ -1,10 +1,10 @@
-# Privacy Policy for Smartlate
+# Privacy Policy
 
 **Last Updated:** November 5, 2024
 
 ## Overview
 
-Smartlate ("the Extension") is committed to protecting your privacy. This privacy policy explains how we handle your data.
+This extension ("the Extension") is committed to protecting your privacy. This privacy policy explains how we handle your data.
 
 ## Data Collection
 
@@ -88,4 +88,4 @@ support@itbcn.com
 
 ## Consent
 
-By using the Smartlate Extension, you consent to this privacy policy.
+By using the  Extension, you consent to this privacy policy.
